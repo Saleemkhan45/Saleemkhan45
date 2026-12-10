@@ -1,6 +1,6 @@
 <!-- ============================== HEADER ============================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0ea5e9,100:6366f1&height=220&section=header&text=Saleem%20Khan&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20MERN%20Developer%20%E2%80%A2%20Backend%20%26%20Security%20Focused&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Saleem Khan" />
+  <img src="./assets/header.svg" width="100%" alt="Saleem Khan" />
 </p>
 
 <p align="center">
@@ -185,5 +185,5 @@ Hands-on repos where I go deep on how production backends really work:
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:0ea5e9,100:0f172a&height=120&section=footer" width="100%" alt="" />
+  <img src="./assets/footer.svg" width="100%" alt="" />
 </p>
