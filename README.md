@@ -1,6 +1,6 @@
 <!-- ============================== HEADER ============================== -->
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Saleem Khan" />
+  <img src="./assets/banner-header.svg" width="100%" alt="Saleem Khan" />
 </p>
 
 <p align="center">
